@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Post Found Item | Campus Lost & Found</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo">Campus Lost & Found</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="new-post.html" class="active">Post Found Item</a>
+    <a href="index.html#lost-items">I Lost Something</a>
+    <a href="my-posts.html">My Posts</a>
+    <a href="login.html">Login</a>
+    <a href="register.html" class="btn-primary-sm">Register</a>
+  </nav>
+</header>
+
+<main class="container">
+  <form class="lost-form" style="max-width:450px;margin:auto;">
+    <h2>Post Found Item</h2>
+
+    <label class="form-label">Item Name</label>
+    <input type="text" required>
+
+    <label class="form-label">Where was it found?</label>
+    <input type="text" required>
+
+    <label class="form-label">Short description (color, brand, any mark)</label>
+    <textarea required></textarea>
+
+    <label class="form-label">Upload Photo (Optional)</label>
+    <input type="file" class="upload-box" accept="image/*">
+
+    <label class="form-label">Your Contact (Instagram / WhatsApp)</label>
+    <input type="text" required>
+
+    <button type="submit" class="btn-primary full-width">Submit</button>
+  </form>
+</main>
+
+<footer class="footer">
+  <p>© 2025 Campus Lost & Found | Mini Project</p>
+</footer>
+
+</body>
+</html>
